@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Prospect Centre - Student Referral Process</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        }
+        .flow-card {
+            background-color: white;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            padding: 1.5rem;
+            width: 100%;
+            margin-bottom: 1rem;
+            margin-top: 1rem;
+        }
+        .decision-card {
+            background-color: #90E0EF;
+            color: #03045E;
+            border-radius: 0.75rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            padding: 1.5rem;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            font-weight: 600;
+            border: 2px solid #00B4D8;
+        }
+        .start-card {
+            background-color: #0077B6;
+            color: white;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            padding: 1.5rem;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+        .end-card {
+            background-color: #D1FAE5;
+            border-top-width: 4px;
+            border-color: #10B981;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            padding: 1.5rem;
+            width: 100%;
+            margin-top: 1rem;
+        }
+        .end-card-loop {
+            background-color: #FEF2F2;
+            border-top-width: 4px;
+            border-color: #EF4444;
+            border-radius: 0.5rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            padding: 1.5rem;
+            width: 100%;
+            margin-top: 1rem;
+        }
+        .arrow {
+            font-size: 2.5rem;
+            color: #00B4D8;
+            margin-top: 0.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .arrow-sm {
+            font-size: 2rem;
+            color: #0077B6;
+        }
+        /* Reverted color classes */
+        .critical-card {
+            border-top-width: 4px;
+            border-color: #EF4444;
+            background-color: #FEF2F2;
+        }
+        .guardrail-card {
+            border-top-width: 4px;
+            border-color: #F59E0B;
+            background-color: #FFFBEB;
+        }
+        .rule-card {
+            border-top-width: 4px;
+            border-color: #0077B6;
+            background-color: #E0F7FA;
+        }
+    </style>
+</head>
+<body class="bg-[#CAF0F8]">
+
+    <header class="bg-[#0077B6] text-white p-8 shadow-lg">
+        <div class="container mx-auto">
+            <h1 class="text-3xl md:text-4xl font-bold text-center">The Prospect Centre: Student Referral Process</h1>
+            <p class="text-center text-lg text-[#CAF0F8] mt-2">A visual guide to the short-term and long-term placement pathways.</p>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8">
+
+        <section class="flex flex-col items-center">
+            <div class="start-card text-center">
+                <span class="font-bold">START</span><br>Incident occurs requiring referral to The Prospect Centre.
+            </div>
+
+            <div class="arrow">&darr;</div>
+
+            <div class="decision-card text-center">
+                <span class="font-bold">DECISION</span><br>Determine Placement Duration
+            </div>
+        </section>
+
+        <section class="mt-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12">
+                
+                <div class="flex flex-col items-center p-4 lg:p-6 bg-blue-50 rounded-lg shadow-inner">
+                    <h2 class="text-2xl font-bold text-center mb-6 text-[#03045E]">Option A: Short Term Placement (1 week or less)</h2>
+                    
+                    <div class="flow-card">
+                        <p class="text-lg font-semibold text-[#0077B6]">1. Phone Conversation with Family</p>
+                        <p class="mt-1 text-gray-700">Inform family of the arrangements at The Prospect Centre (TPC).</p>
+                    </div>
+
+                    <div class="arrow">&darr;</div>
+                    
+                    <div class="flow-card">
+                        <p class="text-lg font-semibold text-[#0077B6]">2. Create Google Doc</p>
+                        <p class="mt-1 text-gray-700">For daily log and to record detailed reasons for enrollment in TPC.</p>
+                    </div>
+
+                    <div class="arrow">&darr;</div>
+
+                    <div class="flow-card critical-card">
+                        <p class="text-lg font-semibold text-red-700">3. Fill in Referral Form (Google Forms)</p>
+                        <p class="mt-1 font-bold text-red-700 italic">Must be completed within 3 days of enrollment.</p>
+                    </div>
+
+                    <div class="arrow">&darr;</div>
+
+                    <div class="flow-card guardrail-card">
+                        <p class="text-lg font-semibold text-yellow-700">4. Arrange Parental Meeting</p>
+                        <p class="mt-1 text-gray-700">To discuss reintegration to mainstream lessons.</p>
+                        <p class="mt-1 font-bold text-yellow-700 italic">Student cannot return to lessons until meeting is held.</p>
+                    </div>
+
+                    <div class="arrow">&darr;</div>
+
+                    <div class="flow-card">
+                        <p class="text-lg font-semibold text-[#0077B6]">5. Create Behaviour Plan</p>
+                        <p class="mt-1 text-gray-700">Student placed on a behaviour plan created and managed in Provision Map.</p>
+                    </div>
+
+                    <div class="end-card">
+                        <p class="text-lg font-bold text-green-700">OUTCOME</p>
+                        <p class="mt-1 text-green-800">Reintegration to mainstream lessons following successful meeting and established behaviour plan.</p>
+                    </div>
+                </div>
+                
+                <div class="flex flex-col items-center p-4 lg:p-6 bg-blue-50 rounded-lg shadow-inner">
+                    <h2 class="text-2xl font-bold text-center mb-6 text-[#03045E]">Option B: Longer Term Placement (More than 1 week)</h2>
+                    
+                    <div class="flow-card">
+                        <p class="text-lg font-semibold text-[#0077B6]">1. Phone Conversation with Family</p>
+                        <p class="mt-1 text-gray-700">Inform family of the arrangements at The Prospect Centre (TPC).</p>
+                    </div>
+
+                    <div class="arrow">&darr;</div>
+                    
+                    <div class="flow-card">
+                        <p class="text-lg font-semibold text-[#0077B6]">2. Create Google Doc</p>
+                        <p class="mt-1 text-gray-700">For daily log and to record detailed reasons for enrollment in TPC.</p>
+                    </div>
+
+                    <div class="arrow">&darr;</div>
+
+                    <div class="flow-card critical-card">
+                        <p class="text-lg font-semibold text-red-700">3. Fill in Referral Form (Google Forms)</p>
+                        <p class="mt-1 font-bold text-red-700 italic">Must be completed within 3 days of enrollment.</p>
+                    </div>
+
+                    <div class="arrow">&darr;</div>
+
+                    <div class="flow-card rule-card">
+                        <p class="text-lg font-semibold text-[#0077B6]">4. Arrange Parental Meeting (Fortnightly)</p>
+                        <p class="mt-1 text-gray-700">To be held at the same time every fortnight.</p>
+                        <p class="mt-1 font-bold text-gray-700 italic">Must be the same day/time each fortnight, as agreed with parents.</p>
+                    </div>
+
+                    <div class="arrow">&darr;</div>
+
+                    <div class="flow-card">
+                        <p class="text-lg font-semibold text-[#0077B6]">5. Hold Review Meeting</p>
+                        <p class="mt-1 text-gray-700">Formally discuss behaviour and progress in TPC.</p>
+                    </div>
+
+                    <div class="arrow">&darr;</div>
+
+                    <div class="decision-card text-center w-full">
+                        <span class="font-bold">DECISION</span><br>Review Outcome
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 w-full mt-4">
+                        
+                        <div class="flex flex-col items-center p-4 bg-white rounded-lg shadow-md">
+                            <p class="font-semibold text-center text-[#03045E]">Path B1: Behaviour Positive</p>
+                            
+                            <div class="arrow-sm my-2">&darr;</div>
+                            
+                            <div class="flow-card w-full text-center">
+                                <p class="text-lg font-semibold text-[#0077B6]">6. Begin Reintegration Process</p>
+                            </div>
+
+                            <div class="arrow-sm my-2">&darr;</div>
+
+                            <div class="flow-card w-full text-center">
+                                <p class="text-lg font-semibold text-[#0077B6]">7. Phased Reintegration</p>
+                                <p class="mt-1 text-gray-700">1/2 lessons coupled with TPC support.</p>
+                            </div>
+                            
+                            <div class="end-card w-full">
+                                <p class="text-lg font-bold text-green-700">OUTCOME</p>
+                                <p class="mt-1 text-green-800">Full reintegration.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex flex-col items-center p-4 bg-white rounded-lg shadow-md">
+                            <p class="font-semibold text-center text-[#03045E]">Path B2: Behaviour Not Sufficiently Improved</p>
+                            
+                            <div class="arrow-sm my-2">&darr;</div>
+                            
+                            <div class="flow-card w-full text-center">
+                                <p class="text-lg font-semibold text-[#0077B6]">6. Continue with TPC Only</p>
+                                <p class="mt-1 text-gray-700">Placement and support continue.</p>
+                            </div>
+
+                            <div class="end-card-loop w-full">
+                                <p class="text-lg font-bold text-red-700">Reintegration Not to Begin</p>
+                                <p class="mt-1 text-red-800">Return to Review Meeting cycle (Repeat Step 5).</p>
+                                <div class="text-3xl text-center mt-2 text-red-700 font-bold">&uarr;</div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+    
+    <footer class="text-center p-6 mt-12 bg-[#0077B6] text-[#CAF0F8] text-sm">
+        <p>This infographic visualizes the internal referral process for The Prospect Centre.</p>
+        <p class="mt-1">Process flow implemented with structured HTML and Tailwind CSS. No SVG or Mermaid.js were used in this document.</p>
+    </footer>
+
+</body>
+</html>
